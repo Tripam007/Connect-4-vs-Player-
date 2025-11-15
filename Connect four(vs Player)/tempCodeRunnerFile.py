@@ -1,0 +1,2 @@
+
+    board[row][col] = piece
